@@ -1,5 +1,5 @@
 # Before you start...
-- We have created a template folder structure [here] if you need. (https://github.com/UltraToon/Team-Fortress-Config-Editor/releases/download/release/template.zip)  
+- We have created a template folder structure [here](https://github.com/UltraToon/Team-Fortress-Config-Editor/releases/download/release/template.zip)  if you need.
 - We recommend you put your own research into choosing what HUD's, Hit sounds, Mods and more of what you like over time. This is just a basis we can provide.
 - Check out [resources](https://github.com/UltraToon/Team-Fortress-Config-Editor/wiki/Creating-a-TF2-config#resources) below. Also join the mastercomfig [discord](https://discord.gg/mastercomfig-389089828249010188) if you need help!
 

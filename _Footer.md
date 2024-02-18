@@ -1,0 +1,1 @@
+Contact me @ UltraToon on discord // Problems or suggestions? Open an issue @ https://github.com/UltraToon/Team-Fortress-Config-Editor/issues

@@ -1,8 +1,7 @@
 # Before you start...
-- We recommend you set up the folder structure before you ACTUALLY put it in your TF2 folder
+- We recommend to setup a folder structure outside of your TF2 folder. You can download a template structure [here](https://github.com/UltraToon/Team-Fortress-Config-Editor/releases/download/release/template.zip)  
 - We recommend you put your own research into choosing what HUD's, Hit sounds, Mods and more of what you like over time. This is just a basis we can provide.
-
-- If you dont know where to put what, download this template basis :)
+- Join the mastercomfig (discord)[https://discord.gg/mastercomfig-389089828249010188] and use youtube tutorials to aid you!
 
 # Step 1
 **To setup a performant basis**

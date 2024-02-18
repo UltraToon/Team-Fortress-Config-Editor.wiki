@@ -1,4 +1,3 @@
-## Welcome to the Team Fortress Config Editor Wiki!
 > [!TIP]
 > If you're too lazy to look here, you can use the 'Quick FAQ' option in the script to get simple info.
 

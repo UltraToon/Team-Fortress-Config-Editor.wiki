@@ -9,7 +9,7 @@
 2. In the customize section, you can set custom weapon crosshairs or binds (I usually put binds in my autoexec.cfg)
 3. Finally, in addons, its recommended to choose: 
  - No Tutorial 
- - Flat Mouse, 
+ - Flat Mouse 
  - Null-Canceling Movement
 4. Follow install instructions.
 > **At the bottom of the page, there should be a button on more info on the docs, its highly recommended to read it, especially https://docs.comfig.app/latest/customization/custom_configs/**

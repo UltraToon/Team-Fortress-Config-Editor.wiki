@@ -1,4 +1,4 @@
-# Perquisites and ethics
+# Before you start...
 - We recommend you set up the folder structure before you ACTUALLY put it in your TF2 folder
 - We recommend you put your own research into choosing what HUD's, Hit sounds, Mods and more of what you like over time. This is just a basis we can provide.
 

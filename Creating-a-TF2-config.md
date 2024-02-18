@@ -1,5 +1,5 @@
 # Before you start...
-- We recommend to setup a folder structure outside of your TF2 folder. You can download a template structure [here](https://github.com/UltraToon/Team-Fortress-Config-Editor/releases/download/release/template.zip)  
+- We have created a template folder structure [here] if you need. (https://github.com/UltraToon/Team-Fortress-Config-Editor/releases/download/release/template.zip)  
 - We recommend you put your own research into choosing what HUD's, Hit sounds, Mods and more of what you like over time. This is just a basis we can provide.
 - Check out [resources](https://github.com/UltraToon/Team-Fortress-Config-Editor/wiki/Creating-a-TF2-config#resources) below. Also join the mastercomfig [discord](https://discord.gg/mastercomfig-389089828249010188) if you need help!
 
@@ -11,7 +11,7 @@
  - No Tutorial 
  - Flat Mouse 
  - Null-Canceling Movement
-4. Follow install instructions.
+4. (Skip step 1) Go to https://docs.comfig.app/latest/setup/install/#next-steps
 > **At the bottom of the page, there should be a button on more info on the docs, its highly recommended to read it, especially https://docs.comfig.app/latest/customization/custom_configs/**
 
 # Step 2 (WIP)

@@ -17,6 +17,6 @@
 - Recommended to use https://cfg.tf/ to create a config
 
 # Resources
-- tf2huds.dev
-- https://mastercomfig.com/huds/1/
-- https://mastercomfig.com/hits/hs/1/
+- [tf2huds.dev](https://tf2huds.dev/)
+- [mastercomfig huds](https://mastercomfig.com/huds/1/)
+- [mastercomfig hitsounds & killsounds](https://mastercomfig.com/hits/hs/1/)

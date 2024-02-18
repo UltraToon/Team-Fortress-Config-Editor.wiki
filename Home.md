@@ -7,7 +7,7 @@
 - Make sure to have powershell 5.1 or later installed (default on Windows 10+)
 - Make sure to have TF2 installed (will get an error if not)
 
-### [Sidebar options]
+### [Sidebar options WIP]
 - Creating a config guide
 - Presets
 - Bases

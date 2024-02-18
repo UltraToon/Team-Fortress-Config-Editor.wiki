@@ -14,7 +14,7 @@
 4. Follow install instructions.
 > **At the bottom of the page, there should be a button on more info on the docs, its highly recommended to read it, especially https://docs.comfig.app/latest/customization/custom_configs/**
 
-# Step 2
+# Step 2 (WIP)
 - Recommended to use https://cfg.tf/ to create a config
 
 # Resources

@@ -1,5 +1,5 @@
 > [!TIP]
-> If you're too lazy to look here, you can use the 'Quick FAQ' option in the script to get simple info.
+> If you're too lazy to look here, you can use the 'Quick FAQ' option in the script to get simple info on script features.
 
 ### [General info]
 > [!IMPORTANT]
